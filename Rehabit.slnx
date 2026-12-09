@@ -5,4 +5,8 @@
     <Project Path="src/Rehabit.Domain/Rehabit.Domain.csproj" />
     <Project Path="src/Rehabit.Infrastructure/Rehabit.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Rehabit.ArchitectureTests/Rehabit.ArchitectureTests.csproj" />
+    <Project Path="tests/Rehabit.IntegrationTests/Rehabit.IntegrationTests.csproj" />
+  </Folder>
 </Solution>
