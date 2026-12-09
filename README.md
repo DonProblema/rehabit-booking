@@ -38,6 +38,44 @@ administrators manage locations, services and staff.
 - [ ] **Phase 4** — Angular frontend (booking flow, my appointments, admin panel)
 - [ ] **Phase 5** — Full Docker setup, documentation and live demo
 
+## Getting started
+
+### Prerequisites
+
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+- [Docker](https://www.docker.com/) (for SQL Server and integration tests)
+
+### Build and test
+
+```bash
+dotnet build
+dotnet test
+```
+
+### Run the API
+
+```bash
+dotnet run --project src/Rehabit.Api --launch-profile http
+```
+
+- Health check: http://localhost:5186/health
+- API reference (Scalar): http://localhost:5186/scalar
+
+## Project structure
+
+```
+rehabit-booking/
+├── src/
+│   ├── Rehabit.Api/              # Controllers, auth, OpenAPI, composition root
+│   ├── Rehabit.Application/      # Use cases, DTOs, validation (by feature)
+│   ├── Rehabit.Domain/           # Entities and business rules
+│   └── Rehabit.Infrastructure/   # EF Core, persistence, external services
+├── tests/
+│   ├── Rehabit.ArchitectureTests/
+│   └── Rehabit.IntegrationTests/
+└── docs/adr/                     # Architecture decision records
+```
+
 ## Development workflow
 
 This repository follows GitHub Flow with protected `main`, pull requests and
