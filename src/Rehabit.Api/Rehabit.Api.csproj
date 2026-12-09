@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Scalar.AspNetCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Rehabit.Application\Rehabit.Application.csproj" />
+    <ProjectReference Include="..\Rehabit.Infrastructure\Rehabit.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

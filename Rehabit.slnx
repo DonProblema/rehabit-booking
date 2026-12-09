@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Rehabit.Api/Rehabit.Api.csproj" />
+    <Project Path="src/Rehabit.Application/Rehabit.Application.csproj" />
+    <Project Path="src/Rehabit.Domain/Rehabit.Domain.csproj" />
+    <Project Path="src/Rehabit.Infrastructure/Rehabit.Infrastructure.csproj" />
+  </Folder>
+</Solution>
